@@ -46,27 +46,26 @@ I do not focus only on websites. I build software that helps businesses manage o
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Core Tech Stack
 
-### Languages
+### Backend & Application Development
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-EA2D2E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### .NET & Backend
-
-<p>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/ASP.NET%20MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Entity%20Framework%20Core-68217A?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Windows%20Forms-0078D7?style=for-the-badge&logo=windows&logoColor=white" />
+</p>
+
+### Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-EA2D2E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
 ### Frontend
@@ -76,7 +75,6 @@ I do not focus only on websites. I build software that helps businesses manage o
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Responsive%20Design-0A66C2?style=for-the-badge" />
 </p>
 
 ### Database
@@ -84,7 +82,6 @@ I do not focus only on websites. I build software that helps businesses manage o
 <p>
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database%20Design-336791?style=for-the-badge" />
 </p>
 
 ### WordPress & E-Commerce
@@ -94,31 +91,21 @@ I do not focus only on websites. I build software that helps businesses manage o
   <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
   <img src="https://img.shields.io/badge/Custom%20Plugins-23282D?style=for-the-badge&logo=wordpress&logoColor=white" />
   <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" />
-  <img src="https://img.shields.io/badge/E--Commerce-7F54B3?style=for-the-badge" />
 </p>
 
-### Server, Deployment & Security
+### Server & Tools
 
 <p>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/CloudPanel-1E88E5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SSL%20%26%20DNS-2E7D32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backup%20Systems-455A64?style=for-the-badge" />
-</p>
-
-### Tools
-
-<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
+
 ---
 
 ## 🏗️ Software Areas
@@ -127,7 +114,7 @@ I do not focus only on websites. I build software that helps businesses manage o
 |---|---|
 | Backend Architecture | Layered structure, services, database logic and maintainable application flow |
 | MVC Applications | ASP.NET Core MVC business panels, dashboards and CRUD-based systems |
-| Automation | Backup flows, business workflow automation and operational helper tools |
+| Automation | Business workflow automation and operational helper tools |
 | E-Commerce | WooCommerce customization, order flows, payment and cargo integrations |
 | Database Systems | SQL Server and MySQL based data-driven applications |
 | Admin Dashboards | Internal tools, reporting panels and management interfaces |
@@ -160,6 +147,7 @@ Upcoming focus:
 - License and activation systems
 - Automation and integration tools
 - Clean, maintainable and scalable project structures
+- English, professional and portfolio-ready repositories
 
 ---
 
