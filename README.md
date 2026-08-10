@@ -2,11 +2,11 @@
 
 I'm a Full-Stack Software Developer focused on building business systems, backend architecture, automation tools and scalable software solutions.
 
-My work covers management panels, inventory and sales systems, automation workflows, WordPress/WooCommerce infrastructure, API integrations and backend-driven applications.
+My work covers management panels, inventory and sales systems, automation workflows, WordPress and WooCommerce infrastructure, API integrations and backend-driven applications.
 
 - 🔧 Building practical software systems for real business needs
-- 🧩 Interested in backend architecture, admin panels and automation
-- 🚀 Working with .NET MVC, C#, Python, Java, WordPress and modern web technologies
+- 🧩 Working on backend architecture, admin panels and automation workflows
+- 🚀 Developing with .NET MVC, C#, Python, Java, WordPress and modern web technologies
 - 🛠️ Focused on clean structure, maintainability and useful software
 
 ---
@@ -56,18 +56,44 @@ My work covers management panels, inventory and sales systems, automation workfl
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
+
+---
+
+## 🧩 What I Build
+
+| Area | Description |
+|---|---|
+| Business Systems | Custom software for real business operations, management and tracking |
+| Admin Panels | Dashboard interfaces, CRUD modules, reporting screens and internal tools |
+| Inventory & Sales | Product, stock, customer, sales and transaction management systems |
+| Automation Tools | Scripts, workflows and tools that reduce repetitive manual work |
+| E-Commerce Infrastructure | WordPress, WooCommerce, payment, cargo and order management workflows |
+| Backend Solutions | API integrations, database-driven applications and scalable backend logic |
 
 ---
 
 ## 🎯 Focus Areas
 
 - Business software systems
+- Backend architecture
 - Admin panels and dashboards
 - Inventory and sales management systems
-- Automation tools
-- WordPress & WooCommerce infrastructure
+- Automation tools and workflow systems
 - API integrations
-- Backend architecture
+- WordPress and WooCommerce infrastructure
 - Scalable software solutions
+
+---
+
+## 🚧 Current Direction
+
+Currently improving my portfolio with modern ASP.NET Core MVC projects, backend systems, automation workflows and business-focused software applications.
+
+Upcoming focus:
+
+- Modern MVC-based business applications
+- Inventory and sales management systems
+- Admin dashboard projects
+- Automation and integration tools
+- Clean, maintainable and scalable project structures
