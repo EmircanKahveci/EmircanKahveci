@@ -2,7 +2,7 @@
   <a href="https://bembaydigital.com">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bembay-digital-banner.png">
-      <img src="./assets/bembay-digital-banner.gif" width="1120" alt="Bembay Digital">
+      <img src="./assets/bembay-digital-logo-reveal.gif" width="1120" alt="Bembay Digital">
     </picture>
   </a>
 </p>
@@ -15,19 +15,24 @@
 </p>
 
 <p align="center">
-  <a href="https://bembaydigital.com"><strong>bembaydigital.com</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/EmircanKahveci?tab=repositories">View repositories</a>
+  <a href="https://bembaydigital.com"><img src="./assets/button-website.png" width="190" alt="Visit bembaydigital.com"></a>
+  &nbsp;
+  <a href="https://github.com/EmircanKahveci?tab=repositories"><img src="./assets/button-repositories.png" width="139" alt="View repositories"></a>
+  &nbsp;
+  <a href="./assets/bembay-digital-logo-reveal.gif?raw=true"><img src="./assets/button-play-animation.png" width="153" alt="Play the Bembay Digital animation"></a>
 </p>
 
 ## What I build
 
-| Area | Work |
-| --- | --- |
-| Business applications | Inventory and sales systems, admin dashboards, reporting and internal tools |
-| Backend & integrations | ASP.NET Core MVC applications, REST APIs and database-backed services |
-| Workflow automation | Tools for repetitive tasks, data processing and calculations |
-| E-commerce | WordPress plugins and WooCommerce payment, shipping and order integrations |
+<p align="center">
+  <img src="./assets/business-systems.png" width="400" alt="Business systems for inventory, sales and admin dashboards">
+  <img src="./assets/backend-apis.png" width="400" alt="Backend development with ASP.NET Core MVC, REST APIs and integrations">
+</p>
+
+<p align="center">
+  <img src="./assets/workflow-automation.png" width="400" alt="Workflow automation, data processing and reporting">
+  <img src="./assets/e-commerce.png" width="400" alt="E-commerce with WordPress, WooCommerce, payments and order flows">
+</p>
 
 ## Tech stack
 
@@ -41,12 +46,10 @@
 
 ## Portfolio roadmap
 
-I’m updating my portfolio with ASP.NET Core MVC projects, with an emphasis on maintainable business applications, workflow automation and licensing tools.
+I’m modernizing my ASP.NET Core MVC portfolio with a focus on business workflows, backend integrations and licensing tools.
 
-| Project | Direction |
-| --- | --- |
-| Inventory Sales Management | Track products, stock and sales in an ASP.NET Core MVC application |
-| Car Sales Management | Manage vehicles, customers and sales in an MVC application |
-| Structural Calculation Tool | Run engineering calculations and generate reports |
-| OpenCV Face Recognition | Explore image processing and face recognition workflows |
-| Biological Analysis Tool | Process and analyze structured data |
+- **Inventory Sales Management** for tracking products, stock and sales.
+- **Car Sales Management** for managing vehicles, customers and transactions.
+- **Structural Calculation Tool** for engineering calculations and reports.
+- **OpenCV Face Recognition** for exploring image processing and recognition workflows.
+- **Biological Analysis Tool** for processing and analyzing structured data.
