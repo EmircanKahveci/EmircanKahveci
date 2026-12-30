@@ -1,169 +1,52 @@
+<p align="center">
+  <a href="https://bembaydigital.com">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bembay-digital-banner.png">
+      <img src="./assets/bembay-digital-banner.gif" width="1120" alt="Bembay Digital">
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">Emircan Kahveci</h1>
 
 <p align="center">
-  <b>Full-Stack Software Developer</b><br/>
-  Building business systems, backend solutions, automation tools and scalable software applications.
+  <strong>Full-Stack Software Developer</strong><br>
+  I build business applications, backend services and tools that automate everyday work.
 </p>
 
 <p align="center">
-  <a href="https://kahveciyazilim.com">
-    <img src="https://img.shields.io/badge/Website-kahveciyazilim.com-blue?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/EmircanKahveci">
-    <img src="https://img.shields.io/badge/GitHub-EmircanKahveci-black?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://bembaydigital.com"><strong>bembaydigital.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/EmircanKahveci?tab=repositories">View repositories</a>
 </p>
 
----
+## What I build
 
-## 👨‍💻 About Me
+| Area | Work |
+| --- | --- |
+| Business applications | Inventory and sales systems, admin dashboards, reporting and internal tools |
+| Backend & integrations | ASP.NET Core MVC applications, REST APIs and database-backed services |
+| Workflow automation | Tools for repetitive tasks, data processing and calculations |
+| E-commerce | WordPress plugins and WooCommerce payment, shipping and order integrations |
 
-I'm a Full-Stack Software Developer focused on building practical software systems for real business needs.
+## Tech stack
 
-My work covers **business management systems, admin panels, inventory and sales applications, automation workflows, backend services, WordPress and WooCommerce infrastructure, API integrations and scalable software solutions**.
+| Area | Technologies |
+| --- | --- |
+| Application development | C#, .NET, ASP.NET Core MVC, Entity Framework Core, REST APIs |
+| Languages & frontend | Python, Java, PHP, JavaScript, React, HTML, CSS, Bootstrap |
+| Databases | SQL Server, MySQL |
+| E-commerce | WordPress, WooCommerce, Elementor |
+| Infrastructure & tools | Docker, Ubuntu, Nginx, Cloudflare, Git, GitHub, Visual Studio, Postman |
 
-I do not focus only on websites. I build software that helps businesses manage operations, automate repetitive tasks, organize data and run digital workflows more efficiently.
+## Portfolio roadmap
 
-- 🔧 Building practical business-oriented software systems
-- 🧩 Working on backend architecture, admin panels and automation workflows
-- 🚀 Developing with .NET MVC, C#, Python, Java, WordPress and modern web technologies
-- 🛠️ Focused on clean structure, maintainability and useful software
-- 📌 Modernizing my portfolio with ASP.NET Core MVC and backend-focused projects
-
----
-
-## 🧩 What I Build
-
-| Area | Description |
-|---|---|
-| Business Systems | Custom software for real business operations, tracking and management |
-| Admin Panels | Dashboard interfaces, CRUD modules, reporting screens and internal tools |
-| Inventory & Sales Systems | Product, stock, customer, sales and transaction management workflows |
-| Automation Tools | Tools and scripts that reduce repetitive manual work |
-| E-Commerce Infrastructure | WordPress, WooCommerce, payment, cargo and order management workflows |
-| Backend Solutions | API integrations, database-driven applications and scalable backend logic |
-| Data & Calculation Tools | Analysis, calculation and reporting tools for structured data |
-
----
-
-## 🧰 Core Tech Stack
-
-### Backend & Application Development
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET%20MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-68217A?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" />
-</p>
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-EA2D2E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-### Database
-
-<p>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### WordPress & E-Commerce
-
-<p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Custom%20Plugins-23282D?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" />
-</p>
-
-### Server & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</p>
-
----
-
-## 🏗️ Software Areas
-
-| Category | Focus |
-|---|---|
-| Backend Architecture | Layered structure, services, database logic and maintainable application flow |
-| MVC Applications | ASP.NET Core MVC business panels, dashboards and CRUD-based systems |
-| Automation | Business workflow automation and operational helper tools |
-| E-Commerce | WooCommerce customization, order flows, payment and cargo integrations |
-| Database Systems | SQL Server and MySQL based data-driven applications |
-| Admin Dashboards | Internal tools, reporting panels and management interfaces |
-
----
-
-## 🎯 Focus Areas
-
-- Business software systems
-- Backend architecture
-- ASP.NET Core MVC applications
-- Admin panels and dashboards
-- Inventory and sales management systems
-- Automation tools and workflow systems
-- API integrations
-- WordPress and WooCommerce infrastructure
-- Scalable and maintainable software solutions
-
----
-
-## 🚧 Current Direction
-
-Currently improving my portfolio with modern ASP.NET Core MVC projects, backend systems, automation workflows and business-focused software applications.
-
-Upcoming focus:
-
-- Modern MVC-based business applications
-- Inventory and sales management systems
-- Admin dashboard projects
-- License and activation systems
-- Automation and integration tools
-- Clean, maintainable and scalable project structures
-- English, professional and portfolio-ready repositories
-
----
-
-## 📌 Portfolio Roadmap
+I’m updating my portfolio with ASP.NET Core MVC projects, with an emphasis on maintainable business applications, workflow automation and licensing tools.
 
 | Project | Direction |
-|---|---|
-| Inventory Sales Management | Modern ASP.NET Core MVC business system |
-| Car Sales Management | MVC-based vehicle, customer and sales management system |
-| Structural Calculation Tool | Engineering calculation and reporting application |
-| OpenCV Face Recognition | Image processing and recognition workflow |
-| Biological Analysis Tool | Data processing and analysis-focused software tool |
-
----
-
-## 📫 Contact
-
-- Website: https://kahveciyazilim.com
-- GitHub: https://github.com/EmircanKahveci
+| --- | --- |
+| Inventory Sales Management | Track products, stock and sales in an ASP.NET Core MVC application |
+| Car Sales Management | Manage vehicles, customers and sales in an MVC application |
+| Structural Calculation Tool | Run engineering calculations and generate reports |
+| OpenCV Face Recognition | Explore image processing and face recognition workflows |
+| Biological Analysis Tool | Process and analyze structured data |
